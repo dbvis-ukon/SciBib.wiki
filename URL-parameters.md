@@ -1,5 +1,7 @@
 # URL Parameters
 
+* Can be used with the front page, /publications/tojson and /publications/tobibtex.
+
 * `~/?year=x`: show all publications of year x or the publications of the last two years, for e.g.
    *  `http://localhost/?year=2016`
    *  `http://localhost/?year=lastTwoYears`
