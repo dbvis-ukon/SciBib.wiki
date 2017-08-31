@@ -16,3 +16,6 @@
 `others`includes publications of types: `Conference, Incollection, Manual, Masterthesis, Misc, PhDThesis, Proceedings, Techreport, Unpublished`  e.g.
    *  `http://localhost/?type=article`
    *  `http://localhost/?type=other`
+
+* `~/?chairs=x`: show all publications of the chair with id x, for e.g.
+   *  `http://localhost/?chairs=1`
